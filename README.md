@@ -1,21 +1,10 @@
-# ClickAway Helpers
+# ClickAway
 
-Native helpers for the ClickAway Chrome extension.
+  Native helpers for the ClickAway Chrome extension.
+  
+  Download them from Releases:          
 
-- `native/` — macOS helper (Swift source, installer and uninstaller).
-- `native/windows/` — Windows helper (Go source, prebuilt x64/ARM64 binaries and PowerShell installers).
-- `release/` — ready-to-upload ZIP files for GitHub Releases.
+  - macOS: ClickAwayHelper-mac.zip
+  - Windows: ClickAwayHelper-windows.zip
 
-The Chrome extension itself is distributed separately (Chrome Web Store).
-
-## macOS
-
-```bash
-bash native/install.sh
-```
-
-## Windows
-
-```powershell
-powershell -ExecutionPolicy Bypass -File native\windows\install.ps1
-```
+  The Chrome extension itself is distributed separately.
